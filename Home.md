@@ -7,6 +7,6 @@ reminder that if you still have questions you can message me at TWTWEthegame@gma
 Credits:
 ___ for the console viewer script
 ___ for the Port forwarding script!
-Unturned by ______
+Unturned by SmartlyDressedGames
 
 I do not own unturned just the server maker. If you feel like forking this off to improve it, please feel free, just make sure to credit me!
