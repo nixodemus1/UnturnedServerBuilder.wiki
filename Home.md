@@ -5,7 +5,7 @@ This is a written version of the video tutorial ment for helping you navigate an
 reminder that if you still have questions you can message me at TWTWEthegame@gmail.com or join my discord at https://discord.gg/tNEMRrP
 
 Credits:
-___ for the console viewer script
+root for the console viewer script
 ___ for the Port forwarding script!
 Unturned by SmartlyDressedGames
 
