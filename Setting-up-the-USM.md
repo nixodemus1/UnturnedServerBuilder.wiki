@@ -54,3 +54,39 @@ btw, that message down there is the results of the software trying to port forwa
 note: the message will apeare even if you are using lan. it can be ignored when your doing lan as obviously the port forwarding will fail cause you're not trying to get onto the internet anyways. 
 
 now comes the fun part, modding!
+the landing page should look like this:
+(14)
+there is the bar where you will paste the url (1) the checkbox where you say if its a map or not (2) and the button to add the mod to the list.
+
+so you can get the URL from the internet or from steam. on steam go to the mod's page and right click then select copy URL. if you are in your browser on the workshop's mod page just copy the url directly
+(steamworkshop)
+you come back and you past that URL in. if it is a map, checkmark the box that says "map?"
+(14b)
+if not leave it uncheckmarked. Then click on "add." that will add the mod to the list of available mods
+(14a)
+
+next tab over are the maps. This is where you will chose what map to play.
+(15)
+If you want to just play the normal map you chose, you dont touch anything and let it go through as normal. however, if you want to play your custom workshop map, you wanna click the map in (2), checkmark "play this map" (1) and then press the "select workshop map" button (3)
+if you have added maps it should look like this
+(15a)
+
+a tab over and you should have your list of mods you wanna play. the list on the left are all the mods you have available and is saved every time. The list on the right are the mods that the server will load.
+(16)
+you want to select mods on the left and click ADD and that will tell the software you want to play. you have to do this EVERY TIME you start the server. if you want to take a mod OFF the server, either cause its broken or cause its slowing down things for any reason, you click the mod on the right and click remove. If you want to get rid of a mod completely from your list of saved mods, you have to chose the mod you want removed on the left and click delete. This will completely take the mod off the list of saved mods.
+(16a)
+
+now you come to the launch page
+(17)
+this is the last page before you server launches for real this time with all your settings and mods. before you click launch you can click the server commands button and it will bring up a webpage with all the commands you can use. it is useful to have. once you click launch tho the software will freeze as it will concentrate on running the server. the server window will pop up.
+(18)
+when it is done loading you and your friends can play! when you are done playing PLEASE dont click x as your server might not save. Instead type "shutdown" into the console and it will save your server and close it.
+
+after which the server will close and the USM will then put you on the final page, the thank you. where it reminds you that if you had any problems, links are in my readme. and you can click end to close the server maker!
+(19)
+
+If you used the .bat file cause the .jar stopped working you will see this:
+(20)
+just press any key and hit enter or x out at this point. it doesnt matter and wont hurt anything!
+
+Thank you for using my server maker!
