@@ -37,4 +37,20 @@ now we talk about password protection! If you want to put a password on your ser
 
 Now we talk about gamemodes. There is quite a bit on this one so I will take my time going step by step. First set max players. (1) note: if you have more than 24 players your server will not be searchable on the internet even if you successfully got it online. By default it is set to 25. just pull it down by 1 if you want it to show up for everybody with the max.
 Next is if PvP is on. PvP stands for player vs player. it gives you the ability to fight other players on your server. checkmark the box (2) if you want to have players able to fight each other.
-viewp
+After is the viewport and thats how you want to play the game. you have 4 options. first person, third person, both, and vehicle. both makes it so players are allowed to switch between modes. and vehicle makes it so that its locked in first person till a player enters a vehicle in which case they are allowed to switch to third person. you can set that with the drop down menu (3)
+the penultimate option is the difficulty of your server. I feel like thats pretty self explanatory and if not, thats what the wiki button is for. another drop down menu you can chose (4)
+Last but certainly not least is the button for cheats. cheats allow players to type commands into the console to mess with the server. checking the box (5) activates the cheats. unchecking it disables cheats. I believe the server owner can appoint mods who will be able to use cheats at all times so they can moderate the server. So cheats really only effect the normal players.
+(11)
+
+last in our line up is the welcome message. its the message players usually see upon signing into the server. This is where people put a nice welcome, or link their discord or youtube or whatever. feel free to type whatever you want to be there.
+(12)
+note: for the love of god, do NOT press enter. never press enter. I never figured out why but it screws up the whole thing. just make your welcome one big paragraph, it will scroll dont worry!
+
+At this point you are done setting up your server and can click next. This will take you to the review section.
+(13)
+If you click "refresh" you can see what the stats are. is there something wrong? did something not save? you can click back to go and change it to your liking and then come back and click refresh till you are satisfied.
+(14)
+btw, that message down there is the results of the software trying to port forward for you. It will usually tell you if it worked or not. it should say something like "port forwarded!" if it worked. however you can get "this port is already in use" in which case you want to try using a different port. or it will get the message above "port forwarding not possible" in that case the software has failed and you need to port forward manually if you want it online.
+note: the message will apeare even if you are using lan. it can be ignored when your doing lan as obviously the port forwarding will fail cause you're not trying to get onto the internet anyways. 
+
+now comes the fun part, modding!
