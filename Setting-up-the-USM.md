@@ -1,7 +1,7 @@
 So after you download the USM there will be some files. one is the actual Unturned Server Maker.jar and then a USMRunner.bat. If the .jar ever stops working, use the .bat to open the software!
 
 After that you should be in the welcome page
-![(1)](file:///C:/Users/Nick%20Chowa/Desktop/programming/unturned%20server%20wiki/1.png)
+![(1)](https://drive.google.com/file/d/1ERb_5vGgCTWM4dpd3JMCVOdDhbUbGNce/view?usp=sharing)
 
 clicking next will take you to setup. PLEASE WAIT TILL "you may now press continue" to show on the console before you click continue.
 ![(2)](https://drive.google.com/file/d/1T8jaO9RTJkMaqU0aLn8HZdA0ewYQNrPi/view?usp=sharing)
