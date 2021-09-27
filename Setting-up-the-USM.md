@@ -1,14 +1,14 @@
 So after you download the USM there will be some files. one is the actual Unturned Server Maker.jar and then a USMRunner.bat. If the .jar ever stops working, use the .bat to open the software!
 
 After that you should be in the welcome page
-![(1)](https://drive.google.com/file/d/1ERb_5vGgCTWM4dpd3JMCVOdDhbUbGNce/view?usp=sharing)
+![(1)](https://github.com/nixodemus1/UnturnedServerBuilder/blob/main/unturned%20server/server/1.png?raw=true)
 
 clicking next will take you to setup. PLEASE WAIT TILL "you may now press continue" to show on the console before you click continue.
-![(2)](https://drive.google.com/file/d/1T8jaO9RTJkMaqU0aLn8HZdA0ewYQNrPi/view?usp=sharing)
+![(2)](https://github.com/nixodemus1/UnturnedServerBuilder/blob/main/unturned%20server/server/2.png?raw=true)
 the console will sometimes freeze, and may even take a while on first startup because its setting up all the files for the server please be patient and wait.
 
 If this is your first time running the USM you will see this screen
-![(3)](https://drive.google.com/file/d/1wsz1kWn4bH2IdJJoax4_p8mPt9TAozmt/view?usp=sharing)
+![(3)](https://github.com/nixodemus1/UnturnedServerBuilder/blob/main/unturned%20server/server/3.png?raw=true)
 just click new and continue and it will create a new default server for you to edit.
 If its NOT your first time and you already made a server, you might see your server name. click on it and click continue to edit/run your already created server
 ![(3a)](https://drive.google.com/file/d/1Pb9iy9LC1I66E1AH7U2M6iFYnzoyLj-P/view?usp=sharing)
