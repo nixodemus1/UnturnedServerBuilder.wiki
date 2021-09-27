@@ -82,7 +82,7 @@ there is the bar where you will paste the url (1) the checkbox where you say if 
 
 so you can get the URL from the internet or from steam. on steam go to the mod's page and right click then select copy URL. if you are in your browser on the workshop's mod page just copy the url directly
 
-![(steamworkshop)](https://github.com/nixodemus1/UnturnedServerBuilder/blob/main/unturned%20server/server/steamworkshop.png?raw=true)
+![(steamworkshop)](https://github.com/nixodemus1/UnturnedServerBuilder/blob/main/unturned%20server/server/steam%20workshop.png?raw=true)
 
 you come back and you past that URL in. if it is a map, checkmark the box that says "map?"
 
